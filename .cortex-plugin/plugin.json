@@ -1,0 +1,7 @@
+{
+  "name": "se-workshop",
+  "description": "SE customer workshop toolkit: lab intake, account planning, and ML container runtime reference",
+  "version": "1.0.0",
+  "author": { "name": "Joey Foley" },
+  "skills": ["./skills"]
+}
